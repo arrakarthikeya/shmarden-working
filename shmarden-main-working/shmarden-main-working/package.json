@@ -1,0 +1,27 @@
+{
+  "name": "shmarden",
+  "private": true,
+  "workspaces": [
+    "shmarden-fe",
+    "shmarden-be",
+    "shmarden-utils"
+  ],
+  "scripts": {
+    "dev": "bash ./dev.sh",
+    "dev:fe": "npm run dev --workspace=shmarden-fe",
+    "dev:be": "npm run dev --workspace=shmarden-be",
+    "build": "concurrently \"npm run build:utils\" \"npm run build:fe\" \"npm run build:be\" --names \"UTILS,FE,BE\" --prefix-colors \"yellow,cyan,magenta\"",
+    "build:utils": "npm run build --workspace=@shmarden-utils/types",
+    "build:fe": "npm run build --workspace=shmarden-fe",
+    "build:be": "npm run build --workspace=shmarden-be",
+    "test": "concurrently \"npm run test:fe\" \"npm run test:be\" --names \"FE,BE\" --prefix-colors \"cyan,magenta\"",
+    "test:fe": "npm run test --workspace=shmarden-fe",
+    "test:be": "npm run test --workspace=shmarden-be",
+    "lint": "concurrently \"npm run lint:fe\" \"npm run lint:be\" --names \"FE,BE\" --prefix-colors \"cyan,magenta\"",
+    "lint:fe": "npm run lint --workspace=shmarden-fe",
+    "lint:be": "npm run lint --workspace=shmarden-be"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "parcel-001",
+    "address": "123 Oak Street, Springfield",
+    "ownerName": "John Smith",
+    "assessedValue": "$150,000",
+    "zoning": "R-1",
+    "acreage": 0.25,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [[[-122.4194, 37.7749], [-122.4180, 37.7749], [-122.4180, 37.7760], [-122.4194, 37.7760], [-122.4194, 37.7749]]]
+    }
+  },
+  {
+    "id": "parcel-002",
+    "address": "456 Maple Avenue, Springfield",
+    "ownerName": "Jane Doe",
+    "assessedValue": "$225,000",
+    "zoning": "R-2",
+    "acreage": 0.5,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [[[-122.4160, 37.7755], [-122.4145, 37.7755], [-122.4145, 37.7770], [-122.4160, 37.7770], [-122.4160, 37.7755]]]
+    }
+  },
+  {
+    "id": "parcel-003",
+    "address": "789 Pine Road, Springfield",
+    "ownerName": "Acme Corp",
+    "assessedValue": "$500,000",
+    "zoning": "C-1",
+    "acreage": 1.2,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [[[-122.4130, 37.7740], [-122.4100, 37.7740], [-122.4100, 37.7765], [-122.4130, 37.7765], [-122.4130, 37.7740]]]
+    }
+  },
+  {
+    "id": "parcel-004",
+    "address": "101 Cedar Lane, Springfield",
+    "ownerName": "Robert Johnson",
+    "assessedValue": "$175,000",
+    "zoning": "R-1",
+    "acreage": 0.33,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [[[-122.4200, 37.7730], [-122.4185, 37.7730], [-122.4185, 37.7745], [-122.4200, 37.7745], [-122.4200, 37.7730]]]
+    }
+  },
+  {
+    "id": "parcel-005",
+    "address": "222 Birch Boulevard, Springfield",
+    "ownerName": "Sarah Williams",
+    "assessedValue": "$300,000",
+    "zoning": "R-3",
+    "acreage": 0.75,
+    "geometry": {
+      "type": "Polygon",
+      "coordinates": [[[-122.4220, 37.7760], [-122.4200, 37.7760], [-122.4200, 37.7780], [-122.4220, 37.7780], [-122.4220, 37.7760]]]
+    }
+  }
+]
